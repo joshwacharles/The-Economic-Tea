@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-07T03:57:33.417504+00:00",
+  "last_updated_utc": "2026-12-07T14:44:23.824706+00:00",
   "markets": {
     "dow_jones": {
       "price": "507.5600",
@@ -25,10 +25,10 @@
       "last_refreshed": "2026-12-05 00:31:10"
     },
     "nifty_50": {
-      "price": 25743.6
+      "price": 25921.2
     },
     "sensex": {
-      "price": 83941.63
+      "price": 84199.85
     },
     "india_cpi": {
       "status": "manual_update_monthly_mospi"
@@ -40,95 +40,95 @@
   "nifty_50_stocks": {
     "RELIANCE.NS": {
       "name": "Reliance Industries",
-      "price": 1327.6
+      "price": 1339.0
     },
     "HDFCBANK.NS": {
       "name": "HDFC Bank",
-      "price": 863.6
+      "price": 869.0
     },
     "BHARTIARTL.NS": {
       "name": "Bharti Airtel",
-      "price": 2039.6
+      "price": 2055.0
     },
     "ICICIBANK.NS": {
       "name": "ICICI Bank",
-      "price": 1653.8
+      "price": 1652.2
     },
     "SBIN.NS": {
       "name": "State Bank of India",
-      "price": 1126.2
+      "price": 1129.8
     },
     "TCS.NS": {
       "name": "Tata Consultancy Services",
-      "price": 2614.7
+      "price": 2664.6
     },
     "BAJFINANCE.NS": {
       "name": "Bajaj Finance",
-      "price": 1065.1
+      "price": 1087.9
     },
     "LT.NS": {
       "name": "Larsen & Toubro",
-      "price": 4111.8
+      "price": 4150.0
     },
     "HINDUNILVR.NS": {
       "name": "Hindustan Unilever",
-      "price": 2208.6
+      "price": 2227.9
     },
     "SUNPHARMA.NS": {
       "name": "Sun Pharmaceutical",
-      "price": 1906.2
+      "price": 1915.0
     },
     "MARUTI.NS": {
       "name": "Maruti Suzuki",
-      "price": 13560.0
+      "price": 13591.0
     },
     "ADANIPORTS.NS": {
       "name": "Adani Ports",
-      "price": 1917.9
+      "price": 1922.5
     },
     "INFY.NS": {
       "name": "Infosys",
-      "price": 1205.2
+      "price": 1221.9
     },
     "ADANIENT.NS": {
       "name": "Adani Enterprises",
-      "price": 2603.0
+      "price": 2613.9
     },
     "AXISBANK.NS": {
       "name": "Axis Bank",
-      "price": 1442.0
+      "price": 1454.0
     },
     "TITAN.NS": {
       "name": "Titan Company",
-      "price": 4622.9
+      "price": 4668.4
     },
     "KOTAKBANK.NS": {
       "name": "Kotak Mahindra Bank",
-      "price": 525.45
+      "price": 522.4
     },
     "M&M.NS": {
       "name": "Mahindra & Mahindra",
-      "price": 3382.4
+      "price": 3370.0
     },
     "ITC.NS": {
       "name": "ITC",
-      "price": 302.05
+      "price": 304.5
     },
     "NTPC.NS": {
       "name": "NTPC",
-      "price": 321.1
+      "price": 328.75
     },
     "ULTRACEMCO.NS": {
       "name": "UltraTech Cement",
-      "price": 11947.0
+      "price": 12070.0
     },
     "HCLTECH.NS": {
       "name": "HCL Technologies",
-      "price": 1473.5
+      "price": 1512.0
     },
     "BEL.NS": {
       "name": "Bharat Electronics",
-      "price": 419.85
+      "price": 420.9
     },
     "TATAMOTORS.NS": {
       "name": "Tata Motors",
@@ -136,111 +136,111 @@
     },
     "WIPRO.NS": {
       "name": "Wipro",
-      "price": 200.26
+      "price": 200.9
     },
     "ASIANPAINT.NS": {
       "name": "Asian Paints",
-      "price": 2570.6
+      "price": 2553.0
     },
     "BAJAJFINSV.NS": {
       "name": "Bajaj Finserv",
-      "price": 1773.5
+      "price": 1799.2
     },
     "POWERGRID.NS": {
       "name": "Power Grid",
-      "price": 261.65
+      "price": 265.3
     },
     "TATASTEEL.NS": {
       "name": "Tata Steel",
-      "price": 161.59
+      "price": 162.5
     },
     "ONGC.NS": {
       "name": "ONGC",
-      "price": 222.56
+      "price": 225.98
     },
     "COALINDIA.NS": {
       "name": "Coal India",
-      "price": 388.2
+      "price": 390.5
     },
     "NESTLEIND.NS": {
       "name": "Nestle India",
-      "price": 1304.3
+      "price": 1310.0
     },
     "JSWSTEEL.NS": {
       "name": "JSW Steel",
-      "price": 1319.3
+      "price": 1346.9
     },
     "GRASIM.NS": {
       "name": "Grasim Industries",
-      "price": 3029.6
+      "price": 3075.0
     },
     "TECHM.NS": {
       "name": "Tech Mahindra",
-      "price": 939.15
+      "price": 963.05
     },
     "HINDALCO.NS": {
       "name": "Hindalco Industries",
-      "price": 916.65
+      "price": 925.9
     },
     "DRREDDY.NS": {
       "name": "Dr Reddy's Labs",
-      "price": 1412.0
+      "price": 1437.0
     },
     "CIPLA.NS": {
       "name": "Cipla",
-      "price": 1483.9
+      "price": 1488.0
     },
     "SBILIFE.NS": {
       "name": "SBI Life Insurance",
-      "price": 1820.0
+      "price": 1832.0
     },
     "HDFCLIFE.NS": {
       "name": "HDFC Life Insurance",
-      "price": 579.6
+      "price": 586.15
     },
     "APOLLOHOSP.NS": {
       "name": "Apollo Hospitals",
-      "price": 9254.0
+      "price": 9348.0
     },
     "DIVISLAB.NS": {
       "name": "Divi's Laboratories",
-      "price": 12833.0
+      "price": 12875.0
     },
     "BAJAJ-AUTO.NS": {
       "name": "Bajaj Auto",
-      "price": 10131.0
+      "price": 10150.0
     },
     "BRITANNIA.NS": {
       "name": "Britannia Industries",
-      "price": 4880.0
+      "price": 4944.0
     },
     "EICHERMOT.NS": {
       "name": "Eicher Motors",
-      "price": 8098.5
+      "price": 8110.0
     },
     "HEROMOTOCO.NS": {
       "name": "Hero MotoCorp",
-      "price": 5416.0
+      "price": 5415.0
     },
     "SHRIRAMFIN.NS": {
       "name": "Shriram Finance",
-      "price": 905.55
+      "price": 899.95
     },
     "TATACONSUM.NS": {
       "name": "Tata Consumer Products",
-      "price": 1119.7
+      "price": 1137.4
     },
     "TRENT.NS": {
       "name": "Trent",
-      "price": 3334.0
+      "price": 3321.1
     },
     "INDUSINDBK.NS": {
       "name": "IndusInd Bank",
-      "price": 929.75
+      "price": 932.0
     },
     "UPL.NS": {
       "name": "UPL",
-      "price": 558.75
+      "price": 556.1
     }
   }
 }

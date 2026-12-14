@@ -1,28 +1,28 @@
 {
-  "last_updated_utc": "2026-12-13T08:58:11.820618+00:00",
+  "last_updated_utc": "2026-12-14T00:38:00.669210+00:00",
   "markets": {
     "dow_jones": {
-      "price": "507.5600",
-      "change": "-4.1700",
-      "change_percent": "-0.8149%"
+      "price": "490.2100",
+      "change": "-1.3700",
+      "change_percent": "-0.2787%"
     },
     "sp500": {
-      "price": "728.0800",
-      "change": "-11.1000",
-      "change_percent": "-1.5017%"
+      "price": "705.2900",
+      "change": "1.7900",
+      "change_percent": "0.2544%"
     },
     "crude_oil_wti": {
-      "date": "2026-12-01",
-      "value": "86.72"
+      "date": "2026-12-08",
+      "value": "84.21"
     },
     "gold_gld_proxy": {
-      "price": "346.9100",
-      "change": "4.0900",
-      "change_percent": "1.1930%"
+      "price": "340.7900",
+      "change": "2.6500",
+      "change_percent": "0.7837%"
     },
     "usd_inr": {
-      "rate": "92.96654574",
-      "last_refreshed": "2026-12-05 00:31:10"
+      "rate": "92.31845687",
+      "last_refreshed": "2026-12-14 00:38:49"
     },
     "nifty_50": {
       "price": 25921.8

@@ -1,5 +1,5 @@
 {
-  "last_updated_utc": "2026-12-28T20:32:22.359826+00:00",
+  "last_updated_utc": "2026-12-29T03:24:27.680870+00:00",
   "markets": {
     "dow_jones": {
       "price": "495.3400",
@@ -28,7 +28,7 @@
       "price": 25390.65
     },
     "sensex": {
-      "price": 82479.22
+      "price": 82519.08
     },
     "india_cpi": {
       "status": "manual_update_monthly_mospi"
